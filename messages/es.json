@@ -515,7 +515,7 @@
         "elderlySmallKids": "Adultos Mayores de 60 y familias con niños pequeños",
         "byAppointment": "*Con cita previa",
         "openToAll": "Abierto a todos",
-        "openToAllEvening": "Abierto a todos 4:30–6:30pm",
+        "openToAllEvening": "Abierto a todos 3:30–5:30pm",
         "closed": "Cerrado",
         "subjectToChange": "¡Sujeto a cambio sin previo aviso!",
         "mannaHelp": "Si necesita ayuda para encontrar comida:",
@@ -523,7 +523,8 @@
         "foodBoxes": "Cajas de comida",
         "miniMarket": "Mercado Pequeño",
         "address": "503 Mill St., Sylva NC 28779",
-        "jan1": "1 de enero"
+        "jan1": "1 de enero",
+        "allLabel": "Todos"
       }
     },
     "howToHelp": {

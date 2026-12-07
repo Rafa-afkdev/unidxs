@@ -514,7 +514,7 @@
         "elderlySmallKids": "Seniors 60+ & Households with Small Children",
         "byAppointment": "*By appointment",
         "openToAll": "Open to All",
-        "openToAllEvening": "Open to All 4:30–6:30pm",
+        "openToAllEvening": "Open to All 3:30–5:30pm",
         "closed": "Closed",
         "subjectToChange": "Subject to change without notice !!!",
         "mannaHelp": "If you need help finding food:",
@@ -522,7 +522,8 @@
         "foodBoxes": "Food boxes",
         "miniMarket": "Mini Market",
         "address": "503 Mill St., Sylva NC 28779",
-        "jan1": "Jan. 1"
+        "jan1": "Jan. 1",
+        "allLabel": "All"
       }
     },
     "howToHelp": {

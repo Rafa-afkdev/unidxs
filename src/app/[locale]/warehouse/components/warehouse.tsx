@@ -283,20 +283,10 @@ export default function WarehouseComponent() {
             {/* Calendar Days Grid */}
             <div className="grid grid-cols-5 gap-2 md:gap-3 p-1">
               {/* Row 1 */}
-              {/* Monday - Location & Phone Card */}
-              <div className="bg-gradient-to-br from-slate-50 to-indigo-50/30 border border-slate-100 rounded-2xl p-2.5 md:p-3 flex flex-col justify-center items-center gap-2 min-h-[140px] shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
-                <div className="flex flex-col items-center justify-center text-center">
-                  <MapPin className="w-4 h-4 text-indigo-600 mb-0.5" />
-                  <span className="text-[11px] md:text-xs font-bold leading-tight text-slate-800">
-                    503 Mill St.,
-                  </span>
-                  <span className="text-[10px] md:text-[11px] text-slate-500 leading-tight">
-                    Sylva NC 28779
-                  </span>
-                </div>
-                <div className="flex items-center justify-center gap-1 text-[11px] md:text-xs font-bold text-slate-800">
-                  <span>📞</span>
-                  <span>(828) 242-7345</span>
+              {/* Monday - Subject to change without notice */}
+              <div className="bg-gradient-to-br from-amber-50/60 to-orange-50/30 border border-amber-200/80 rounded-2xl p-2.5 md:p-3 min-h-[140px] flex flex-col justify-center shadow-sm hover:shadow-xl hover:border-amber-300 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="text-[11px] md:text-xs text-amber-900 font-black tracking-tight bg-amber-100/70 py-2.5 px-3 rounded-xl border border-amber-200/60 text-center leading-snug">
+                  {t("calendar.events.subjectToChange")}
                 </div>
               </div>
 
@@ -326,7 +316,7 @@ export default function WarehouseComponent() {
                 </div>
               </div>
 
-              {/* Wednesday 2 - Open Pantry (Seniors 60+ & Kids) + Open to All Evening */}
+              {/* Wednesday 2 - Open Pantry (Seniors 60+ & Kids) + Open to All 3:30-5:30pm */}
               <div className="bg-gradient-to-br from-emerald-50/60 to-white rounded-2xl border border-emerald-100 p-2.5 md:p-3 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-emerald-200 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
                 <div className="flex justify-between items-start">
                   <div className="font-extrabold text-base md:text-lg text-slate-800">
@@ -357,22 +347,80 @@ export default function WarehouseComponent() {
                 </div>
               </div>
 
-              {/* Thursday 3 & Friday 4 - Subject to change without notice (Spanning 2 columns) */}
-              <div className="col-span-2 bg-gradient-to-br from-amber-50/60 to-orange-50/30 border border-amber-200/80 rounded-2xl p-2.5 md:p-3 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-amber-300 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.01]">
-                <div className="flex justify-between items-center text-slate-700 font-extrabold text-base md:text-lg">
-                  <span>3</span>
-                  <span>4</span>
+              {/* Thursday 3 */}
+              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="font-bold text-base md:text-lg text-slate-500">
+                  3
                 </div>
-                <div className="my-auto text-[11px] md:text-xs text-amber-900 font-black tracking-tight bg-amber-100/70 py-2.5 px-3 rounded-xl border border-amber-200/60 text-center leading-snug">
-                  {t("calendar.events.subjectToChange")}
+              </div>
+
+              {/* Friday 4 - Location & Phone Card */}
+              <div className="bg-gradient-to-br from-slate-50 to-indigo-50/30 border border-slate-100 rounded-2xl p-2.5 md:p-3 flex flex-col justify-between min-h-[140px] shadow-sm hover:shadow-md transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="font-extrabold text-base md:text-lg text-slate-700 text-left">
+                  4
+                </div>
+                <div className="flex flex-col items-center justify-center text-center my-1">
+                  <MapPin className="w-4 h-4 text-indigo-600 mb-0.5" />
+                  <span className="text-[11px] md:text-xs font-bold leading-tight text-slate-800">
+                    503 Mill St.,
+                  </span>
+                  <span className="text-[10px] md:text-[11px] text-slate-500 leading-tight">
+                    Sylva NC 28779
+                  </span>
+                </div>
+                <div className="flex items-center justify-center gap-1 text-[11px] md:text-xs font-bold text-slate-800">
+                  <span>📞</span>
+                  <span>(828) 242-7345</span>
                 </div>
               </div>
 
               {/* Row 2 */}
-              {/* Monday 7 - Social Media Card */}
+              {/* Monday 7 - Open Pantry (All) 1:00pm-4:30pm */}
+              <div className="bg-gradient-to-br from-emerald-50/60 to-white rounded-2xl border border-emerald-100 p-2.5 md:p-3 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-emerald-200 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="flex justify-between items-start">
+                  <div className="font-extrabold text-base md:text-lg text-slate-800">
+                    7
+                  </div>
+                  <span className="flex h-2 w-2 rounded-full bg-emerald-500 shadow-md shadow-emerald-200" />
+                </div>
+                <div className="my-auto flex flex-col bg-emerald-500/10 rounded-lg p-2 border border-emerald-500/20 text-center">
+                  <span className="text-[9px] md:text-[10px] text-slate-800 font-bold leading-tight">
+                    {t("calendar.events.openPantry")}{" "}
+                    <span className="text-emerald-700 font-black">
+                      ({t("calendar.events.allLabel")})
+                    </span>
+                  </span>
+                  <span className="text-[8.5px] md:text-[9.5px] text-slate-700 font-bold underline mt-1">
+                    1:00pm-4:30pm
+                  </span>
+                </div>
+              </div>
+
+              {/* Tuesday 8 */}
+              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="font-bold text-base md:text-lg text-slate-500">
+                  8
+                </div>
+              </div>
+
+              {/* Wednesday 9 */}
+              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="font-bold text-base md:text-lg text-slate-500">
+                  9
+                </div>
+              </div>
+
+              {/* Thursday 10 */}
+              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="font-bold text-base md:text-lg text-slate-500">
+                  10
+                </div>
+              </div>
+
+              {/* Friday 11 - Social Media Card */}
               <div className="bg-gradient-to-br from-blue-50 to-indigo-50/30 border border-blue-100 rounded-2xl p-3 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-blue-200 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02] text-center">
                 <div className="font-bold text-base md:text-lg text-slate-700 text-left">
-                  7
+                  11
                 </div>
                 <div className="my-auto space-y-2">
                   <div className="flex justify-center gap-1.5 text-[9px] font-bold text-blue-600/90">
@@ -386,59 +434,11 @@ export default function WarehouseComponent() {
                 </div>
               </div>
 
-              {/* Tuesday 8 & Wednesday 9 - Closed (Spanning 2 columns) */}
-              <div className="col-span-2 bg-gradient-to-br from-red-50/40 to-white rounded-2xl border border-red-100 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-red-200 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.01]">
-                <div className="flex justify-between items-center text-slate-400 font-medium text-xs md:text-sm">
-                  <span>8</span>
-                  <span>9</span>
-                </div>
-                <div className="text-[10px] md:text-xs text-red-600 font-extrabold tracking-wide uppercase bg-red-50/50 p-2 rounded-lg border border-red-100/30 text-center flex items-center justify-center gap-2">
-                  <span>&larr;</span>
-                  <span>{t("calendar.events.closed")}</span>
-                  <span>&rarr;</span>
-                </div>
-              </div>
-
-              {/* Thursday 10 */}
-              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
-                <div className="font-bold text-base md:text-lg text-slate-500">
-                  10
-                </div>
-              </div>
-
-              {/* Friday 11 */}
-              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
-                <div className="font-bold text-base md:text-lg text-slate-500">
-                  11
-                </div>
-              </div>
-
               {/* Row 3 */}
-              {/* Monday 14 - MANNA Foodbank Box (Spans Row 3, 4 & 5) */}
-              <div className="row-span-3 bg-gradient-to-br from-amber-50 to-yellow-100/50 border-2 border-yellow-400 rounded-2xl p-3 flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-left">
-                <div className="flex items-center justify-between">
-                  <span className="text-[11px] md:text-xs font-black text-amber-800 uppercase tracking-tight">
-                    MANNA FOODBANK
-                  </span>
-                  <span className="font-bold text-base md:text-lg text-slate-700">
-                    14
-                  </span>
-                </div>
-                <div className="space-y-2 my-auto">
-                  <div className="text-[9.5px] md:text-[11px] font-bold text-amber-900 leading-snug">
-                    {t("calendar.events.mannaHelp")}
-                  </div>
-                  <a
-                    href="https://mannafoodbank.org/find-food/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[9px] md:text-[10px] text-amber-700 underline block font-semibold hover:text-amber-800 transition-colors break-all"
-                  >
-                    mannafoodbank.org/find-food
-                  </a>
-                  <div className="text-[9px] md:text-[10px] text-amber-900 font-medium">
-                    {t("calendar.events.mannaHelpline")}
-                  </div>
+              {/* Monday 14 */}
+              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="font-bold text-base md:text-lg text-slate-500">
+                  14
                 </div>
               </div>
 
@@ -468,7 +468,7 @@ export default function WarehouseComponent() {
                 </div>
               </div>
 
-              {/* Wednesday 16 - Open Pantry (Seniors 60+ & Kids) + Open to All Evening */}
+              {/* Wednesday 16 - Open Pantry (Seniors 60+ & Kids) + Open to All 3:30-5:30pm */}
               <div className="bg-gradient-to-br from-emerald-50/60 to-white rounded-2xl border border-emerald-100 p-2.5 md:p-3 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-emerald-200 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
                 <div className="flex justify-between items-start">
                   <div className="font-extrabold text-base md:text-lg text-slate-800">
@@ -506,26 +506,67 @@ export default function WarehouseComponent() {
                 </div>
               </div>
 
-              {/* Friday 18 */}
-              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
-                <div className="font-bold text-base md:text-lg text-slate-500">
-                  18
+              {/* Friday 18 - MANNA Foodbank Box (Spans Row 3, 4 & 5) */}
+              <div className="row-span-3 bg-gradient-to-br from-amber-50 to-yellow-100/50 border-2 border-yellow-400 rounded-2xl p-3 flex flex-col justify-between shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-left">
+                <div className="flex items-center justify-between">
+                  <span className="text-[11px] md:text-xs font-black text-amber-800 uppercase tracking-tight">
+                    MANNA FOODBANK
+                  </span>
+                  <span className="font-bold text-base md:text-lg text-slate-700">
+                    18
+                  </span>
+                </div>
+                <div className="space-y-2 my-auto">
+                  <div className="text-[9.5px] md:text-[11px] font-bold text-amber-900 leading-snug">
+                    {t("calendar.events.mannaHelp")}
+                  </div>
+                  <a
+                    href="https://mannafoodbank.org/find-food/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[9px] md:text-[10px] text-amber-700 underline block font-semibold hover:text-amber-800 transition-colors break-all"
+                  >
+                    mannafoodbank.org/find-food
+                  </a>
+                  <div className="text-[9px] md:text-[10px] text-amber-900 font-medium">
+                    {t("calendar.events.mannaHelpline")}
+                  </div>
                 </div>
               </div>
 
               {/* Row 4 */}
-              {/* Monday (Occupied by Monday 14 MANNA row-span-3) */}
-
-              {/* Tuesday 22 & Wednesday 23 - Closed (Spanning 2 columns) */}
-              <div className="col-span-2 bg-gradient-to-br from-red-50/40 to-white rounded-2xl border border-red-100 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-red-200 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.01]">
-                <div className="flex justify-between items-center text-slate-400 font-medium text-xs md:text-sm">
-                  <span>22</span>
-                  <span>23</span>
+              {/* Monday 21 - Open Pantry (All) 1:00pm-4:30pm */}
+              <div className="bg-gradient-to-br from-emerald-50/60 to-white rounded-2xl border border-emerald-100 p-2.5 md:p-3 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-emerald-200 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="flex justify-between items-start">
+                  <div className="font-extrabold text-base md:text-lg text-slate-800">
+                    21
+                  </div>
+                  <span className="flex h-2 w-2 rounded-full bg-emerald-500 shadow-md shadow-emerald-200" />
                 </div>
-                <div className="text-[10px] md:text-xs text-red-600 font-extrabold tracking-wide uppercase bg-red-50/50 p-2 rounded-lg border border-red-100/30 text-center flex items-center justify-center gap-2">
-                  <span>&larr;</span>
-                  <span>{t("calendar.events.closed")}</span>
-                  <span>&rarr;</span>
+                <div className="my-auto flex flex-col bg-emerald-500/10 rounded-lg p-2 border border-emerald-500/20 text-center">
+                  <span className="text-[9px] md:text-[10px] text-slate-800 font-bold leading-tight">
+                    {t("calendar.events.openPantry")}{" "}
+                    <span className="text-emerald-700 font-black">
+                      ({t("calendar.events.allLabel")})
+                    </span>
+                  </span>
+                  <span className="text-[8.5px] md:text-[9.5px] text-slate-700 font-bold underline mt-1">
+                    1:00pm-4:30pm
+                  </span>
+                </div>
+              </div>
+
+              {/* Tuesday 22 */}
+              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="font-bold text-base md:text-lg text-slate-500">
+                  22
+                </div>
+              </div>
+
+              {/* Wednesday 23 */}
+              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="font-bold text-base md:text-lg text-slate-500">
+                  23
                 </div>
               </div>
 
@@ -536,15 +577,15 @@ export default function WarehouseComponent() {
                 </div>
               </div>
 
-              {/* Friday 25 */}
-              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
-                <div className="font-bold text-base md:text-lg text-slate-500">
-                  25
-                </div>
-              </div>
+              {/* Friday (Occupied by Friday 18 MANNA row-span-3) */}
 
               {/* Row 5 */}
-              {/* Monday (Occupied by Monday 14 MANNA row-span-3) */}
+              {/* Monday 28 */}
+              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
+                <div className="font-bold text-base md:text-lg text-slate-500">
+                  28
+                </div>
+              </div>
 
               {/* Tuesday 29 & Wednesday 30 - Closed (Spanning 2 columns) */}
               <div className="col-span-2 bg-gradient-to-br from-red-50/40 to-white rounded-2xl border border-red-100 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-xl hover:border-red-200 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.01]">
@@ -566,12 +607,7 @@ export default function WarehouseComponent() {
                 </div>
               </div>
 
-              {/* Friday Jan 1 */}
-              <div className="bg-white rounded-2xl border border-slate-100/80 p-3 md:p-4 min-h-[140px] flex flex-col justify-between shadow-sm hover:shadow-md hover:border-indigo-100/50 transition-all duration-300 hover:-translate-y-1 hover:scale-[1.02]">
-                <div className="font-bold text-sm md:text-base text-slate-500">
-                  {t("calendar.events.jan1")}
-                </div>
-              </div>
+              {/* Friday (Occupied by Friday 18 MANNA row-span-3) */}
             </div>
           </motion.div>
 
